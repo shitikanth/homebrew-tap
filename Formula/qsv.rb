@@ -1,8 +1,8 @@
 class Qsv < Formula
   desc "Ultra-fast CSV data-wrangling toolkit"
   homepage "https://qsv.dathere.com/"
-  url "https://github.com/dathere/qsv/releases/download/29.0.0/qsv-29.0.0-aarch64-apple-darwin.zip"
-  sha256 "63a4cfde04eff5168bba3765ebfdcf04c6b8b27002911ccd183f076bef67dd53"
+  url "https://github.com/dathere/qsv/releases/download/30.0.0/qsv-30.0.0-aarch64-apple-darwin.zip"
+  sha256 "96c1af729e4415ae554fba3937995f5facabebc5efc2f35be975a04fda05c5ad"
   license any_of: ["MIT", "Unlicense"]
 
   # dathere publishes no x86_64-apple-darwin asset as of 22.0.1
@@ -11,8 +11,8 @@ class Qsv < Formula
 
   # The release archives ship no completions, so pull them from the tagged source.
   resource "completions-bash" do
-    url "https://raw.githubusercontent.com/dathere/qsv/29.0.0/contrib/completions/examples/qsv.bash"
-    sha256 "3f87e2a93c674c2d46d284c8088936e3f958ff461fbc53f7ddf8b7a1cf9852f8"
+    url "https://raw.githubusercontent.com/dathere/qsv/30.0.0/contrib/completions/examples/qsv.bash"
+    sha256 "16e9da5ed526d5c0e55059381199f7276498efc911cb049dc76b808214527bfc"
 
     livecheck do
       formula :parent
@@ -20,8 +20,8 @@ class Qsv < Formula
   end
 
   resource "completions-zsh" do
-    url "https://raw.githubusercontent.com/dathere/qsv/29.0.0/contrib/completions/examples/qsv.zsh"
-    sha256 "436fe2db843eacf228fced8fa118bf88cbe53978034116b15621fb84059c80ef"
+    url "https://raw.githubusercontent.com/dathere/qsv/30.0.0/contrib/completions/examples/qsv.zsh"
+    sha256 "71faf3bde0c0e8fb2cfb86be7d55b197c622bf91a9fbfa96c95734a8931349c0"
 
     livecheck do
       formula :parent
@@ -29,8 +29,8 @@ class Qsv < Formula
   end
 
   resource "completions-fish" do
-    url "https://raw.githubusercontent.com/dathere/qsv/29.0.0/contrib/completions/examples/qsv.fish"
-    sha256 "3280baebee224baa60fbbd45795604c133704a5cc5569bc3b20d78ca5f1c17d4"
+    url "https://raw.githubusercontent.com/dathere/qsv/30.0.0/contrib/completions/examples/qsv.fish"
+    sha256 "fc2148cb307eb8679ac59b0cadd97451d7b902a332d14d53ca740d016f53b96e"
 
     livecheck do
       formula :parent
