@@ -2,11 +2,11 @@ cask "xh" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "apple-darwin", linux: "unknown-linux-musl"
 
-  version "0.26.3"
-  sha256 arm:          "50d61bd755942752b054297a1612ec191654f137f8939673cda83c686cb5b0f2",
-         intel:        "b1c07e42238485bdcbed0982766f58b4daa631f0a33870100054ef5fbb4a3c4b",
-         arm64_linux:  "a45d8cb6c234c6850f9fc2395fc3544ab7691fb511237f00179aedba1bcd525e",
-         x86_64_linux: "cbbf53bd76007d57d95e4bed8ba7fb3b7fcec22af4bdfc1ff119cd5de351e74f"
+  version "0.26.4"
+  sha256 arm:          "1547ec794126a1a81f17eeb3210026a4f01c31c1605cd180b0c6964568869d68",
+         intel:        "633979708bda3379a0947c222effa39308bae0f0bb6815579c7b4ffdc5929531",
+         arm64_linux:  "e6f00c36412c53e41d066a334751b62ff74a63801ca0afa451423d52e4e2dd01",
+         x86_64_linux: "9c5a7e80b07585c74a4447f6729946c14cabcc23acdcf7106ca305e812b56bc9"
 
   url "https://github.com/ducaale/xh/releases/download/v#{version}/xh-v#{version}-#{arch}-#{os}.tar.gz"
   name "xh"
